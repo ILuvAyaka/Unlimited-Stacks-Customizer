@@ -1,15 +1,14 @@
-﻿# Mod jar binaries (not distributed in this repository)
+# Mod jar binaries (not distributed in this repository)
 *.jar
 
 # Backup and patcher artifacts
 *.bak
-*.jar.bak
+*.tmp
 
-# Temporary and test files
-test*
+# Temporary and working directories
 extracted/
 tmp/
-*.tmp
+temp/
 
 # IDE and editor files
 .idea/
